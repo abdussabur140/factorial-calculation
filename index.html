@@ -3,17 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javascript</title>
+    <title>Factorial Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <div id="demo">
+    <div class="container">
+        <div class="items">
+            <h2 class="heading">Factorial Calculator</h2>
 
+            <label for="number" class="lebel" >Enter a number for calculate factorial:</label><br><br><br>
+            <input type="number" id="number" min="1">
+            <button class="btn" onclick="calculateFactorial()">Calculate</button>
+
+            <p id="result"></p>
+
+            <script src="script.js"> </script>
+        </div>
     </div>
-
-
-
-    <script src="script.js"></script>
 </body>
 </html>
